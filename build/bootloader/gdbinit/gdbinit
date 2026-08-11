@@ -1,0 +1,2 @@
+source D:/Projekte/ESP32/workspace/IDF-RTOS-blink/build/bootloader/gdbinit/symbols
+source D:/Projekte/ESP32/workspace/IDF-RTOS-blink/build/bootloader/gdbinit/connect

@@ -1,0 +1,78 @@
+\doxysection{D:\+/\+\+Projekte/\+\+ESP32/\+workspace/\+\+IDF-\/\+RTOS-\/blink/\+main/\+blink\+\_\+example\+\_\+main.c File Reference}
+\hypertarget{blink__example__main_8c}{}\label{blink__example__main_8c}\index{D:/Projekte/ESP32/workspace/IDF-\/RTOS-\/blink/main/blink\_example\_main.c@{D:/Projekte/ESP32/workspace/IDF-\/RTOS-\/blink/main/blink\_example\_main.c}}
+
+
+Blink Example with free\+RTOS Tasks.  
+
+
+{\ttfamily \+\#include $<$stdio.\+h$>$}\newline
+{\ttfamily \+\#include "{}freertos/\+\+Free\+RTOS.\+h"{}}\newline
+{\ttfamily \+\#include "{}freertos/\+task.\+h"{}}\newline
+{\ttfamily \+\#include "{}driver/\+gpio.\+h"{}}\newline
+{\ttfamily \+\#include "{}esp\+\_\+log.\+h"{}}\newline
+{\ttfamily \+\#include "{}led\+\_\+strip.\+h"{}}\newline
+{\ttfamily \+\#include "{}sdkconfig.\+h"{}}\newline
+Include dependency graph for blink\+\_\+example\+\_\+main.\+c:\+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{blink__example__main_8c__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Macros}
+\begin{DoxyCompactItemize}
+\item 
+\+\#define \doxymbox{\hyperlink{blink__example__main_8c_a75c828ed6c02fcd44084e67a032e422c}{FOREVER}}~1
+\item 
+\+\#define \doxymbox{\hyperlink{blink__example__main_8c_ab795a48e4796e4b0fca47a1341469d12}{BLINK\+\_\+\+GPIO}}~CONFIG\+\_\+\+BLINK\+\_\+\+GPIO
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{blink__example__main_8c_a7dfd9b79bc5a37d7df40207afbc5431f}\label{blink__example__main_8c_a7dfd9b79bc5a37d7df40207afbc5431f} 
+void {\bfseries setup} (void)
+\begin{DoxyCompactList}\small\item\em ESP32-\/\+C6-\/\+DEVKIT1 einrichten. GPIO einrichten. \end{DoxyCompactList}\item 
+\Hypertarget{blink__example__main_8c_abbb45786c4c07749ee4d3bfd10a4d661}\label{blink__example__main_8c_abbb45786c4c07749ee4d3bfd10a4d661} 
+void {\bfseries timer\+\_\+\+Task} (void \texorpdfstring{$\ast$}{*}pv\+Parameters)
+\begin{DoxyCompactList}\small\item\em schickt jede Sekunde eine Nachricht an die led\+\_\+task(). \end{DoxyCompactList}\item 
+\Hypertarget{blink__example__main_8c_a630544a7f0a2cc40d8a7fefab7e2fe70}\label{blink__example__main_8c_a630544a7f0a2cc40d8a7fefab7e2fe70} 
+void {\bfseries app\+\_\+main} (void)
+\begin{DoxyCompactList}\small\item\em Hauptprogamm. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{blink__example__main_8c_a020ce4d76b506a9a47b3967afdd6a754}\label{blink__example__main_8c_a020ce4d76b506a9a47b3967afdd6a754} 
+Queue\+Handle\+\_\+t {\bfseries LED\+\_\+\+Queue}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Blink Example with free\+RTOS Tasks. 
+
+\begin{DoxyRefDesc}{Todo}
+\item[\doxymbox{\hyperlink{todo__todo000001}{Todo}}]Doxygen dokumenattion.\end{DoxyRefDesc}
+
+
+\begin{DoxyAuthor}{Author}
+Stefan Hinderegger -\/ \href{mailto:s.hinderegger@online.de}{\texttt{s.\+hinderegger@online.\+de}}
+\end{DoxyAuthor}
+This example code is in the Public Domain (or CC0 licensed, at your option.)
+
+Unless required by applicable law or agreed to in writing, this software is distributed on an "{}\+AS IS"{} BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
+
+\label{blink__example__main_8c_doc-define-members}
+\Hypertarget{blink__example__main_8c_doc-define-members}
+\doxysubsection{Macro Definition Documentation}
+\Hypertarget{blink__example__main_8c_ab795a48e4796e4b0fca47a1341469d12}\index{blink\_example\_main.c@{blink\_example\_main.c}!BLINK\_GPIO@{BLINK\_GPIO}}
+\index{BLINK\_GPIO@{BLINK\_GPIO}!blink\_example\_main.c@{blink\_example\_main.c}}
+\doxysubsubsection{\texorpdfstring{BLINK\_GPIO}{BLINK\_GPIO}}
+{\footnotesize\ttfamily \label{blink__example__main_8c_ab795a48e4796e4b0fca47a1341469d12} 
+\+\#define BLINK\+\_\+\+GPIO~CONFIG\+\_\+\+BLINK\+\_\+\+GPIO}
+
+Use project configuration menu (idf.\+py menuconfig) to choose the GPIO to blink, or you can edit the following line and set a number here. \Hypertarget{blink__example__main_8c_a75c828ed6c02fcd44084e67a032e422c}\index{blink\_example\_main.c@{blink\_example\_main.c}!FOREVER@{FOREVER}}
+\index{FOREVER@{FOREVER}!blink\_example\_main.c@{blink\_example\_main.c}}
+\doxysubsubsection{\texorpdfstring{FOREVER}{FOREVER}}
+{\footnotesize\ttfamily \label{blink__example__main_8c_a75c828ed6c02fcd44084e67a032e422c} 
+\+\#define FOREVER~1}
+
+FOREVER Makro für while Schleifen. 
